@@ -1,0 +1,10 @@
+api
+*.out
+.gocache/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+.env
+.env.local
+vendor/
